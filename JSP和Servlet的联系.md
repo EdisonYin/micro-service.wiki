@@ -30,3 +30,6 @@ PageContext
 
 9.Config
 getServletConfig
+
+follow link is about the detail:
+https://www.cnblogs.com/keyi/p/7636760.html
