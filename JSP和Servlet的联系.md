@@ -6,10 +6,13 @@
 `
 out->response.getWriter;
 `
+
 2. request
 对应Service方法的request参数
+
 3. response
 对应response参数
+
 4.session
 request.getSession
 
