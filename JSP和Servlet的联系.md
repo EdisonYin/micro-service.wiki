@@ -11,23 +11,23 @@ out->response.getWriter;
 3. response
 对应response参数
 
-4.session
+4. session
 request.getSession
 
-5.application
+5. application
 getServletContext
 
-6.exception
+6. exception
 Throwable
 
-7.page
+7. page
 this
 
-8.pageContext
+8. pageContext
 PageContext
 
-9.Config
+9. Config
 getServletConfig
 
-follow link is about the detail:
+Follow link is about the detail:
 https://www.cnblogs.com/keyi/p/7636760.html
