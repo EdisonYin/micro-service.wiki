@@ -3,9 +3,7 @@
 ## JSP对象 怎样获得
 
 1. out
-`
 out->response.getWriter;
-`
 
 2. request
 对应Service方法的request参数
